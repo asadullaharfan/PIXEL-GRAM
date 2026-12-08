@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "290230865428",
+    "project_id": "pixel-gram-9d7a6",
+    "storage_bucket": "pixel-gram-9d7a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290230865428:android:86d0ec2dc22c27806a6101",
+        "android_client_info": {
+          "package_name": "com.asadullah.pixelgram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnABtIAYSMEN59gMK8Vl5Yuo0dc66YxwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

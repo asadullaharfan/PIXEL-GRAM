@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "PixelGram",
+    "slug": "pixelgram",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#090B13" },
+    "android": { "package": "com.pixelgram.social" },
+    "web": { "bundler": "metro" }
+  }
+}
